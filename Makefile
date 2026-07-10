@@ -7,7 +7,7 @@ INPUT_SMOKE_OUT := /tmp/keyghost-input-smoke.out
 INPUT_SMOKE_ERR := /tmp/keyghost-input-smoke.err
 INPUT_SMOKE_OSA_OUT := /tmp/keyghost-input-osascript.out
 INPUT_SMOKE_OSA_ERR := /tmp/keyghost-input-osascript.err
-.PHONY: test build agent run mock smoke v01-profile-flow v01-check v01-real-agent-smoke v01-input-smoke v01-acceptance doctor clean
+.PHONY: test build install uninstall agent run mock smoke v01-profile-flow v01-check v01-real-agent-smoke v01-input-smoke v01-acceptance doctor clean
 
 test:
 	go test ./...
@@ -15,6 +15,13 @@ test:
 build: agent
 	go build -o $(BIN) ./cmd/keyghost
 	cp $(BIN) keyghost
+
+install: build
+	cp keyghost /usr/local/bin/keyghost
+	cp agent-macos/.build/debug/keyghost-agent /usr/local/bin/keyghost-agent
+
+uninstall:
+	rm -f /usr/local/bin/keyghost /usr/local/bin/keyghost-agent
 
 agent:
 	cd $(AGENT_DIR) && swift build
