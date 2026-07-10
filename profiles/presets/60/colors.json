@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "keyGroups": {
+    "m0_0": "accent",
+    "m1_1": "alpha",
+    "m1_10": "alpha",
+    "m1_11": "alpha",
+    "m1_12": "alpha",
+    "m1_13": "any",
+    "m1_2": "alpha",
+    "m1_3": "alpha",
+    "m1_4": "alpha",
+    "m1_5": "alpha",
+    "m1_6": "alpha",
+    "m1_7": "alpha",
+    "m1_8": "alpha",
+    "m1_9": "alpha",
+    "m2_0": "any",
+    "m2_1": "alpha",
+    "m2_10": "alpha",
+    "m2_11": "alpha",
+    "m2_12": "alpha",
+    "m2_13": "alpha",
+    "m2_14": "any",
+    "m2_2": "alpha",
+    "m2_3": "alpha",
+    "m2_4": "alpha",
+    "m2_5": "alpha",
+    "m2_6": "alpha",
+    "m2_7": "alpha",
+    "m2_8": "alpha",
+    "m2_9": "alpha",
+    "m3_0": "any",
+    "m3_1": "alpha",
+    "m3_10": "alpha",
+    "m3_11": "alpha",
+    "m3_13": "danger",
+    "m3_2": "alpha",
+    "m3_3": "alpha",
+    "m3_4": "alpha",
+    "m3_5": "alpha",
+    "m3_6": "alpha",
+    "m3_7": "alpha",
+    "m3_8": "alpha",
+    "m3_9": "alpha",
+    "m4_0": "any",
+    "m4_10": "alpha",
+    "m4_11": "alpha",
+    "m4_13": "any",
+    "m4_15": "any",
+    "m4_2": "alpha",
+    "m4_3": "alpha",
+    "m4_4": "alpha",
+    "m4_5": "alpha",
+    "m4_6": "alpha",
+    "m4_7": "alpha",
+    "m4_8": "alpha",
+    "m4_9": "alpha",
+    "m5_0": "any",
+    "m5_1": "any",
+    "m5_10": "any",
+    "m5_14": "any",
+    "m5_15": "any",
+    "m5_16": "any",
+    "m5_2": "any",
+    "m5_6": "thumb",
+    "m5_9": "any"
+  },
+  "colors": {
+    "defaults": {
+      "fg": "#5f6365",
+      "bg": "#d8d8d5",
+      "border": "#9b9d99",
+      "pressedFg": "#111111",
+      "pressedBg": "#f0c02d",
+      "pressedBorder": "#d39a08"
+    },
+    "groups": {
+      "accent": {
+        "fg": "#eafff3",
+        "bg": "#35c5a1",
+        "border": "#159579"
+      },
+      "alpha": {
+        "fg": "#5f6365",
+        "bg": "#d8d8d5",
+        "border": "#9b9d99"
+      },
+      "any": {
+        "fg": "#e4e1dc",
+        "bg": "#53575a",
+        "border": "#383b3d"
+      },
+      "danger": {
+        "fg": "#fff3ed",
+        "bg": "#e4563f",
+        "border": "#b83c2b"
+      },
+      "thumb": {
+        "fg": "#4a3510",
+        "bg": "#e4ad1f",
+        "border": "#c88e06"
+      }
+    },
+    "keys": {}
+  }
+}

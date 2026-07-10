@@ -1,0 +1,847 @@
+{
+  "name": "NuPhy Air75 V2",
+  "description": "Generated from nuphy-air75-v2-via3.json for KeyGhost v0.2 display/editing",
+  "unit": 4,
+  "keys": [
+    {
+      "id": "esc",
+      "label": "Esc",
+      "keyCode": 53,
+      "x": 0.0,
+      "y": 0.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "function"
+    },
+    {
+      "id": "f1",
+      "label": "F1",
+      "keyCode": 122,
+      "x": 1.0,
+      "y": 0.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "function"
+    },
+    {
+      "id": "f2",
+      "label": "F2",
+      "keyCode": 120,
+      "x": 2.0,
+      "y": 0.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "function"
+    },
+    {
+      "id": "f3",
+      "label": "F3",
+      "keyCode": 99,
+      "x": 3.0,
+      "y": 0.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "function"
+    },
+    {
+      "id": "f4",
+      "label": "F4",
+      "keyCode": 118,
+      "x": 4.0,
+      "y": 0.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "function"
+    },
+    {
+      "id": "f5",
+      "label": "F5",
+      "keyCode": 96,
+      "x": 5.0,
+      "y": 0.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "function"
+    },
+    {
+      "id": "f6",
+      "label": "F6",
+      "keyCode": 97,
+      "x": 6.0,
+      "y": 0.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "function"
+    },
+    {
+      "id": "f7",
+      "label": "F7",
+      "keyCode": 98,
+      "x": 7.0,
+      "y": 0.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "function"
+    },
+    {
+      "id": "f8",
+      "label": "F8",
+      "keyCode": 100,
+      "x": 8.0,
+      "y": 0.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "function"
+    },
+    {
+      "id": "f9",
+      "label": "F9",
+      "keyCode": 101,
+      "x": 9.0,
+      "y": 0.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "function"
+    },
+    {
+      "id": "f10",
+      "label": "F10",
+      "keyCode": 109,
+      "x": 10.0,
+      "y": 0.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "function"
+    },
+    {
+      "id": "f11",
+      "label": "F11",
+      "keyCode": 103,
+      "x": 11.0,
+      "y": 0.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "function"
+    },
+    {
+      "id": "f12",
+      "label": "F12",
+      "keyCode": 111,
+      "x": 12.0,
+      "y": 0.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "function"
+    },
+    {
+      "id": "delete",
+      "label": "Delete",
+      "keyCode": 117,
+      "x": 13.0,
+      "y": 0.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "function"
+    },
+    {
+      "id": "pgup",
+      "label": "PgUp",
+      "keyCode": 116,
+      "x": 14.0,
+      "y": 0.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "function"
+    },
+    {
+      "id": "pgdn",
+      "label": "PgDn",
+      "keyCode": 121,
+      "x": 15.0,
+      "y": 0.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "function"
+    },
+    {
+      "id": "grave",
+      "label": "`",
+      "keyCode": 50,
+      "x": 0.0,
+      "y": 1.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "normal"
+    },
+    {
+      "id": "1",
+      "label": "1",
+      "keyCode": 18,
+      "x": 1.0,
+      "y": 1.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "normal"
+    },
+    {
+      "id": "2",
+      "label": "2",
+      "keyCode": 19,
+      "x": 2.0,
+      "y": 1.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "normal"
+    },
+    {
+      "id": "3",
+      "label": "3",
+      "keyCode": 20,
+      "x": 3.0,
+      "y": 1.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "normal"
+    },
+    {
+      "id": "4",
+      "label": "4",
+      "keyCode": 21,
+      "x": 4.0,
+      "y": 1.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "normal"
+    },
+    {
+      "id": "5",
+      "label": "5",
+      "keyCode": 23,
+      "x": 5.0,
+      "y": 1.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "normal"
+    },
+    {
+      "id": "6",
+      "label": "6",
+      "keyCode": 22,
+      "x": 6.0,
+      "y": 1.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "normal"
+    },
+    {
+      "id": "7",
+      "label": "7",
+      "keyCode": 26,
+      "x": 7.0,
+      "y": 1.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "normal"
+    },
+    {
+      "id": "8",
+      "label": "8",
+      "keyCode": 28,
+      "x": 8.0,
+      "y": 1.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "normal"
+    },
+    {
+      "id": "9",
+      "label": "9",
+      "keyCode": 25,
+      "x": 9.0,
+      "y": 1.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "normal"
+    },
+    {
+      "id": "0",
+      "label": "0",
+      "keyCode": 29,
+      "x": 10.0,
+      "y": 1.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "normal"
+    },
+    {
+      "id": "-",
+      "label": "-",
+      "keyCode": 27,
+      "x": 11.0,
+      "y": 1.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "normal"
+    },
+    {
+      "id": "=",
+      "label": "=",
+      "keyCode": 24,
+      "x": 12.0,
+      "y": 1.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "normal"
+    },
+    {
+      "id": "backspace",
+      "label": "Backspace",
+      "keyCode": 51,
+      "x": 13.0,
+      "y": 1.0,
+      "w": 2.0,
+      "h": 1.0,
+      "type": "function"
+    },
+    {
+      "id": "home",
+      "label": "Home",
+      "keyCode": 115,
+      "x": 15.0,
+      "y": 1.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "function"
+    },
+    {
+      "id": "tab",
+      "label": "Tab",
+      "keyCode": 48,
+      "x": 0.0,
+      "y": 2.0,
+      "w": 1.5,
+      "h": 1.0,
+      "type": "function"
+    },
+    {
+      "id": "q",
+      "label": "Q",
+      "keyCode": 12,
+      "x": 1.5,
+      "y": 2.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "normal"
+    },
+    {
+      "id": "w",
+      "label": "W",
+      "keyCode": 13,
+      "x": 2.5,
+      "y": 2.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "normal"
+    },
+    {
+      "id": "e",
+      "label": "E",
+      "keyCode": 14,
+      "x": 3.5,
+      "y": 2.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "normal"
+    },
+    {
+      "id": "r",
+      "label": "R",
+      "keyCode": 15,
+      "x": 4.5,
+      "y": 2.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "normal"
+    },
+    {
+      "id": "t",
+      "label": "T",
+      "keyCode": 17,
+      "x": 5.5,
+      "y": 2.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "normal"
+    },
+    {
+      "id": "y",
+      "label": "Y",
+      "keyCode": 16,
+      "x": 6.5,
+      "y": 2.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "normal"
+    },
+    {
+      "id": "u",
+      "label": "U",
+      "keyCode": 32,
+      "x": 7.5,
+      "y": 2.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "normal"
+    },
+    {
+      "id": "i",
+      "label": "I",
+      "keyCode": 34,
+      "x": 8.5,
+      "y": 2.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "normal"
+    },
+    {
+      "id": "o",
+      "label": "O",
+      "keyCode": 31,
+      "x": 9.5,
+      "y": 2.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "normal"
+    },
+    {
+      "id": "p",
+      "label": "P",
+      "keyCode": 35,
+      "x": 10.5,
+      "y": 2.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "normal"
+    },
+    {
+      "id": "left-bracket",
+      "label": "[",
+      "keyCode": 33,
+      "x": 11.5,
+      "y": 2.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "normal"
+    },
+    {
+      "id": "right-bracket",
+      "label": "]",
+      "keyCode": 30,
+      "x": 12.5,
+      "y": 2.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "normal"
+    },
+    {
+      "id": "backslash",
+      "label": "\\",
+      "keyCode": 42,
+      "x": 13.5,
+      "y": 2.0,
+      "w": 1.5,
+      "h": 1.0,
+      "type": "normal"
+    },
+    {
+      "id": "end",
+      "label": "End",
+      "keyCode": 119,
+      "x": 15.0,
+      "y": 2.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "function"
+    },
+    {
+      "id": "caps",
+      "label": "Caps",
+      "keyCode": 57,
+      "x": 0.0,
+      "y": 3.0,
+      "w": 1.75,
+      "h": 1.0,
+      "type": "modifier"
+    },
+    {
+      "id": "a",
+      "label": "A",
+      "keyCode": 0,
+      "x": 1.75,
+      "y": 3.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "normal"
+    },
+    {
+      "id": "s",
+      "label": "S",
+      "keyCode": 1,
+      "x": 2.75,
+      "y": 3.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "normal"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "keyCode": 2,
+      "x": 3.75,
+      "y": 3.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "normal"
+    },
+    {
+      "id": "f",
+      "label": "F",
+      "keyCode": 3,
+      "x": 4.75,
+      "y": 3.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "function"
+    },
+    {
+      "id": "g",
+      "label": "G",
+      "keyCode": 5,
+      "x": 5.75,
+      "y": 3.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "normal"
+    },
+    {
+      "id": "h",
+      "label": "H",
+      "keyCode": 4,
+      "x": 6.75,
+      "y": 3.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "normal"
+    },
+    {
+      "id": "j",
+      "label": "J",
+      "keyCode": 38,
+      "x": 7.75,
+      "y": 3.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "normal"
+    },
+    {
+      "id": "k",
+      "label": "K",
+      "keyCode": 40,
+      "x": 8.75,
+      "y": 3.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "normal"
+    },
+    {
+      "id": "l",
+      "label": "L",
+      "keyCode": 37,
+      "x": 9.75,
+      "y": 3.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "normal"
+    },
+    {
+      "id": "semicolon",
+      "label": ";",
+      "keyCode": 41,
+      "x": 10.75,
+      "y": 3.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "normal"
+    },
+    {
+      "id": "quote",
+      "label": "'",
+      "keyCode": 39,
+      "x": 11.75,
+      "y": 3.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "normal"
+    },
+    {
+      "id": "return",
+      "label": "Return",
+      "keyCode": 36,
+      "x": 12.75,
+      "y": 3.0,
+      "w": 2.25,
+      "h": 1.0,
+      "type": "function"
+    },
+    {
+      "id": "ins",
+      "label": "Ins",
+      "keyCode": 2059,
+      "x": 15.0,
+      "y": 3.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "function"
+    },
+    {
+      "id": "shift",
+      "label": "Shift",
+      "keyCode": 56,
+      "x": 0.0,
+      "y": 4.0,
+      "w": 2.25,
+      "h": 1.0,
+      "type": "modifier"
+    },
+    {
+      "id": "z",
+      "label": "Z",
+      "keyCode": 6,
+      "x": 2.25,
+      "y": 4.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "normal"
+    },
+    {
+      "id": "x",
+      "label": "X",
+      "keyCode": 7,
+      "x": 3.25,
+      "y": 4.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "normal"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "keyCode": 8,
+      "x": 4.25,
+      "y": 4.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "normal"
+    },
+    {
+      "id": "v",
+      "label": "V",
+      "keyCode": 9,
+      "x": 5.25,
+      "y": 4.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "normal"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "keyCode": 11,
+      "x": 6.25,
+      "y": 4.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "normal"
+    },
+    {
+      "id": "n",
+      "label": "N",
+      "keyCode": 45,
+      "x": 7.25,
+      "y": 4.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "normal"
+    },
+    {
+      "id": "m",
+      "label": "M",
+      "keyCode": 46,
+      "x": 8.25,
+      "y": 4.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "normal"
+    },
+    {
+      "id": "comma",
+      "label": ",",
+      "keyCode": 43,
+      "x": 9.25,
+      "y": 4.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "normal"
+    },
+    {
+      "id": "period",
+      "label": ".",
+      "keyCode": 47,
+      "x": 10.25,
+      "y": 4.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "normal"
+    },
+    {
+      "id": "slash",
+      "label": "/",
+      "keyCode": 44,
+      "x": 11.25,
+      "y": 4.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "normal"
+    },
+    {
+      "id": "shift-2",
+      "label": "Shift",
+      "keyCode": 60,
+      "x": 12.25,
+      "y": 4.0,
+      "w": 1.75,
+      "h": 1.0,
+      "type": "modifier"
+    },
+    {
+      "id": "up",
+      "label": "Up",
+      "keyCode": 126,
+      "x": 14.0,
+      "y": 4.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "function"
+    },
+    {
+      "id": "del",
+      "label": "Del",
+      "keyCode": 2080,
+      "x": 15.0,
+      "y": 4.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "function"
+    },
+    {
+      "id": "ctrl",
+      "label": "Ctrl",
+      "keyCode": 59,
+      "x": 0.0,
+      "y": 5.0,
+      "w": 1.25,
+      "h": 1.0,
+      "type": "modifier"
+    },
+    {
+      "id": "opt",
+      "label": "Opt",
+      "keyCode": 58,
+      "x": 1.25,
+      "y": 5.0,
+      "w": 1.25,
+      "h": 1.0,
+      "type": "modifier"
+    },
+    {
+      "id": "cmd",
+      "label": "Cmd",
+      "keyCode": 55,
+      "x": 2.5,
+      "y": 5.0,
+      "w": 1.25,
+      "h": 1.0,
+      "type": "modifier"
+    },
+    {
+      "id": "space",
+      "label": "Space",
+      "keyCode": 49,
+      "x": 3.75,
+      "y": 5.0,
+      "w": 6.25,
+      "h": 1.0,
+      "type": "space"
+    },
+    {
+      "id": "cmd-2",
+      "label": "Cmd",
+      "keyCode": 54,
+      "x": 10.0,
+      "y": 5.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "modifier"
+    },
+    {
+      "id": "fn",
+      "label": "Fn",
+      "keyCode": 2079,
+      "x": 11.0,
+      "y": 5.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "modifier"
+    },
+    {
+      "id": "left",
+      "label": "Left",
+      "keyCode": 123,
+      "x": 12.0,
+      "y": 5.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "function"
+    },
+    {
+      "id": "down",
+      "label": "Down",
+      "keyCode": 125,
+      "x": 13.0,
+      "y": 5.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "function"
+    },
+    {
+      "id": "right",
+      "label": "Right",
+      "keyCode": 124,
+      "x": 14.0,
+      "y": 5.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "function"
+    },
+    {
+      "id": "menu",
+      "label": "Menu",
+      "keyCode": 2083,
+      "x": 15.0,
+      "y": 5.0,
+      "w": 1.0,
+      "h": 1.0,
+      "type": "function"
+    }
+  ]
+}

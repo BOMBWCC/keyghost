@@ -1,0 +1,216 @@
+{
+  // Profile format version. Increment only when the file shape changes in a
+  // way that needs migration logic.
+  "version": 1,
+
+  // Human-readable profile name shown in the TUI status line.
+  "name": "NuPhy Air75 V2",
+
+  // Tool that generated this profile. The project name is "keyghost".
+  "generator": "keyghost",
+
+  // ISO-8601 timestamp for troubleshooting and future re-import workflows.
+  "generatedAt": "2026-06-29T00:00:00+08:00",
+
+  // Original source metadata. VIA import uses this only as provenance; it
+  // does not mean KeyGhost writes back to the vendor JSON or firmware.
+  "source": {
+    "type": "via",
+    "path": "docs/nuphy-air75-v2-via3.json",
+    "vendorId": "0x19F5",
+    "productId": "0x3246"
+  },
+
+  // Firmware switch matrix size from the VIA JSON. This is not the visual
+  // keyboard row/column count. Use it to validate matrix coordinates and
+  // detect duplicate physical switches.
+  "matrix": {
+    "rows": 6,
+    "cols": 17
+  },
+
+  "layout": {
+    // TUI scale: one layout unit maps to a fixed character width in the
+    // renderer. This controls visual size, not firmware behavior.
+    "unit": 4,
+
+    // VIA/KLE coordinate model: x/y are unit positions, w/h are unit sizes.
+    // This allows Alice, split, 40%, ortholinear, and unusual layouts as long
+    // as their JSON describes physical positions.
+    "coordinateSystem": "kle-unit",
+
+    "keys": [
+      {
+        // Physical key id. New VIA imports should prefer stable matrix ids
+        // like m0_0 instead of semantic ids like esc, because the user may
+        // later display or bind this physical key as something else.
+        "id": "m0_0",
+
+        // Optional semantic hint. First import may leave this empty because
+        // KeyGhost is not reading QMK/VIA dynamic keymap yet.
+        "defaultId": "",
+
+        // TUI display text. Empty string renders an empty keycap. The user can
+        // manually set this to Esc, Q, Space, arrows, etc.
+        "label": "",
+
+        // Original firmware matrix coordinate from VIA layouts.keymap.
+        "matrix": "0,0",
+
+        // Physical layout position and size in KLE/VIA units.
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1,
+
+        // Input binding. Imported VIA layout defaults to type "none" because
+        // layouts.keymap tells us physical position, not macOS CGEvent keyCode.
+        // Users can manually fill keyCode when they want this keycap to react.
+        "input": {
+          // system: normal OS-listenable key.
+          // custom: project-defined virtual/custom key such as Fn/MO(1).
+          // none: display only, no event matching.
+          "type": "none",
+
+          // Platform/backend namespace for keyCode. keyCode is stable only
+          // inside the same platform and backend, not across OSes.
+          "platform": "macos",
+          "backend": "cg-event",
+
+          // Null means unbound. Example for Esc on macOS CGEvent: 53.
+          "keyCode": null
+        },
+
+        // Color group lookup. Color priority is:
+        // colors.keys[key.id] > colors.groups[key.colorGroup] > colors.defaults.
+        "colorGroup": "any",
+
+        // Master switch. false means ignore this key entirely.
+        "enabled": true,
+
+        // TUI visibility. false keeps the key in the config but does not draw it.
+        "visible": true,
+
+        // Event responsiveness. false means draw the key, but do not highlight
+        // it from input events. Useful for decorative or unobservable keys.
+        "interactive": false
+      },
+
+      {
+        "id": "m5_6",
+        "defaultId": "",
+        "label": "",
+        "matrix": "5,6",
+        "x": 3.75,
+        "y": 5,
+        "w": 6.25,
+        "h": 1,
+        "input": {
+          "type": "none",
+          "platform": "macos",
+          "backend": "cg-event",
+          "keyCode": null
+        },
+        "colorGroup": "thumb",
+        "enabled": true,
+        "visible": true,
+        "interactive": false
+      }
+    ]
+  },
+
+  "colors": {
+    // Fallback colors for every visible key.
+    "defaults": {
+      "fg": "#5f6365",
+      "bg": "#d8d8d5",
+      "border": "#9b9d99",
+      "pressedFg": "#111111",
+      "pressedBg": "#f0c02d",
+      "pressedBorder": "#d39a08"
+    },
+
+    // Group colors. A key opts in with colorGroup.
+    "groups": {
+      "any": {
+        "fg": "#e4e1dc",
+        "bg": "#53575a",
+        "border": "#383b3d"
+      },
+      "alpha": {
+        "fg": "#5f6365",
+        "bg": "#d8d8d5",
+        "border": "#9b9d99"
+      },
+      "thumb": {
+        "fg": "#4a3510",
+        "bg": "#e4ad1f",
+        "border": "#c88e06"
+      },
+      "accent": {
+        "fg": "#eafff3",
+        "bg": "#35c5a1",
+        "border": "#159579"
+      },
+      "danger": {
+        "fg": "#fff3ed",
+        "bg": "#e4563f",
+        "border": "#b83c2b"
+      }
+    },
+
+    // Per-key colors keyed by layout.keys[].id. This has highest priority.
+    "keys": {
+      "m0_0": {
+        "fg": "#eafff3",
+        "bg": "#35c5a1",
+        "border": "#159579"
+      }
+    }
+  },
+
+  // Reserved for keyboard-RGB-like terminal effects. First implementation can
+  // keep this disabled and render static colors only.
+  "effects": {
+    "enabled": false,
+    "active": "static",
+    "presets": {
+      // Static means use colors.defaults/groups/keys with no animation.
+      "static": {
+        "type": "static"
+      },
+
+      // Breathing effect: interpolate through colors over time.
+      "breathing": {
+        "type": "breathing",
+        "speed": 0.8,
+        "colors": ["#53575a", "#35c5a1"]
+      },
+
+      // Horizontal wave effect. Useful for wide layouts, Alice, and split
+      // boards because x/y positions are already in layout coordinates.
+      "wave": {
+        "type": "wave",
+        "direction": "left-to-right",
+        "speed": 1.0,
+        "colors": ["#35c5a1", "#e4ad1f", "#e4563f"]
+      },
+
+      // Rainbow wave. The renderer can derive colors by key x/y and time.
+      "rainbow": {
+        "type": "rainbow",
+        "direction": "left-to-right",
+        "speed": 1.0,
+        "saturation": 0.8,
+        "brightness": 0.9
+      },
+
+      // Reactive effect for pressed keys.
+      "reactive": {
+        "type": "reactive",
+        "durationMs": 300,
+        "pressedBg": "#f0c02d"
+      }
+    }
+  }
+}

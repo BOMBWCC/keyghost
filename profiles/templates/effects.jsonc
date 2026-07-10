@@ -1,0 +1,58 @@
+{
+  // 动态效果模板。
+  // 第一版可以只支持 static + pressed 高亮。
+  // breathing / wave / rainbow / reactive 先作为保留配置。
+  "version": 1,
+
+  "effects": {
+    "enabled": false,
+
+    // 当前启用的效果。
+    "active": "static",
+
+    // 动画和按下状态冲突时的优先级。
+    // pressed-over-effect：按下状态覆盖动画，推荐默认值。
+    // effect-over-pressed：动画覆盖按下状态。
+    // blend：混合颜色，后续再实现。
+    "priority": "pressed-over-effect",
+
+    "presets": {
+      // static：不做动画，只使用 colors.defaults/groups/keys。
+      "static": {
+        "type": "static"
+      },
+
+      // breathing：呼吸灯，在多个颜色之间随时间渐变。
+      "breathing": {
+        "type": "breathing",
+        "speed": 0.8,
+        "colors": ["#53575a", "#35c5a1"]
+      },
+
+      // wave：横向或纵向波浪。因为每个 key 有 x/y 坐标，
+      // 所以 Alice、分体、异形布局也可以根据位置计算波浪。
+      "wave": {
+        "type": "wave",
+        "direction": "left-to-right",
+        "speed": 1.0,
+        "colors": ["#35c5a1", "#e4ad1f", "#e4563f"]
+      },
+
+      // rainbow：彩虹波浪。渲染器可以根据 key 的 x/y 和时间推导颜色。
+      "rainbow": {
+        "type": "rainbow",
+        "direction": "left-to-right",
+        "speed": 1.0,
+        "saturation": 0.8,
+        "brightness": 0.9
+      },
+
+      // reactive：按下时触发短暂反应效果。
+      "reactive": {
+        "type": "reactive",
+        "durationMs": 300,
+        "pressedBg": "#f0c02d"
+      }
+    }
+  }
+}

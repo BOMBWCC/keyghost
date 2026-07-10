@@ -1,0 +1,74 @@
+{
+  // 物理布局模板。
+  // 这个文件是用户最可能手动修改的部分：按键位置、宽度、可见性。
+  "version": 1,
+
+  // 固件 switch matrix 规格。注意：这不是物理键盘看起来有几排几列。
+  "matrix": {
+    "rows": 6,
+    "cols": 17
+  },
+
+  "layout": {
+    // TUI 渲染缩放单位。只影响显示大小。
+    "unit": 4,
+
+    // VIA/KLE 坐标体系：x/y 是位置，w/h 是按键尺寸，单位都是 u。
+    "coordinateSystem": "kle-unit",
+
+    // 可选。可以自动从 keys 计算。保留它有利于居中显示、窗口尺寸和动画归一化。
+    "bounds": {
+      "x": 0,
+      "y": 0,
+      "w": 16,
+      "h": 6
+    },
+
+    "keys": [
+      {
+        // 物理 key id。建议用 matrix id，例如 m0_0。
+        // 这样即使用户把这颗键显示成别的文字，id 也不用改。
+        "id": "m0_0",
+
+        // VIA layouts.keymap 里的固件矩阵坐标。
+        "matrix": "0,0",
+
+        // 物理位置和尺寸，单位是 kle-unit。
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1,
+
+        // 可选。记录这个 key 来自 VIA keymap 的哪个位置，方便调试和重新导入。
+        // itemIndex 建议使用原始数组下标，包含 {"w": ...} 这类布局控制项。
+        "source": {
+          "type": "via-layout-keymap",
+          "rowIndex": 0,
+          "itemIndex": 0
+        },
+
+        // 总开关。false 表示程序完全忽略这个键。
+        "enabled": true,
+
+        // 是否显示在 TUI 中。false 表示保留配置，但不画出来。
+        "visible": true
+      },
+
+      {
+        "id": "m5_6",
+        "matrix": "5,6",
+        "x": 3.75,
+        "y": 5,
+        "w": 6.25,
+        "h": 1,
+        "source": {
+          "type": "via-layout-keymap",
+          "rowIndex": 5,
+          "itemIndex": 6
+        },
+        "enabled": true,
+        "visible": true
+      }
+    ]
+  }
+}

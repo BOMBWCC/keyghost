@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "profileId": "preset-80",
+  "name": "NuPhy Air75 V2",
+  "description": "Built-in KeyGhost preset. Edit this preset source if the default labels or key bindings need correction.",
+  "generator": "keyghost",
+  "generatedAt": "2026-06-29T00:00:00+08:00",
+  "source": {
+    "type": "preset-via",
+    "path": "docs/nuphy-air75-v2-via3.json",
+    "vendorId": "0x19F5",
+    "productId": "0x3246",
+    "hash": "sha256:5c159cd4f219b8556e44ecc5aaecbbc1b905dcb69b4ad0ff3009f4f5f7fa7dbe"
+  },
+  "files": {
+    "layout": "./layout.json",
+    "bindings": "./bindings.json",
+    "colors": "./colors.json",
+    "effects": "./effects.json"
+  },
+  "mergePolicy": {
+    "inlineOverridesFiles": true
+  },
+  "matrix": {},
+  "layout": {
+    "unit": 0,
+    "keys": null
+  },
+  "bindings": {},
+  "colors": {
+    "colors": {
+      "defaults": {},
+      "groups": null,
+      "keys": null
+    }
+  },
+  "effects": {
+    "effects": {
+      "enabled": false,
+      "active": "",
+      "presets": null
+    }
+  }
+}

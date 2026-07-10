@@ -1,0 +1,4 @@
+{"version":1,"type":"keyDown","seq":1,"sessionId":"mock-session","source":"mock","keyCode":0,"label":"A","modifiers":{"shift":false,"control":false,"option":false,"command":false,"capsLock":false,"fn":false},"isRepeat":false,"timestampMs":1000}
+{"version":1,"type":"keyUp","seq":2,"sessionId":"mock-session","source":"mock","keyCode":0,"label":"A","modifiers":{"shift":false,"control":false,"option":false,"command":false,"capsLock":false,"fn":false},"isRepeat":false,"timestampMs":1100}
+{"version":1,"type":"keyDown","seq":3,"sessionId":"mock-session","source":"mock","keyCode":11,"label":"B","modifiers":{"shift":false,"control":false,"option":false,"command":false,"capsLock":false,"fn":false},"isRepeat":false,"timestampMs":1200}
+{"version":1,"type":"keyDown","seq":4,"sessionId":"mock-session","source":"mock","keyCode":8,"label":"C","modifiers":{"shift":true,"control":false,"option":false,"command":false,"capsLock":false,"fn":false},"isRepeat":false,"timestampMs":1300}

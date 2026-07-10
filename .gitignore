@@ -1,0 +1,5 @@
+.build/
+agent-macos/.build/
+bin/
+.DS_Store
+*.zip

@@ -1,0 +1,773 @@
+{
+  "version": 1,
+  "bindings": {
+    "m0_0": {
+      "defaultId": "escape",
+      "label": "Esc",
+      "interactive": true,
+      "input": {
+        "type": "system",
+        "platform": "macos",
+        "backend": "cg-event",
+        "keyCode": 53,
+        "code": "Escape"
+      }
+    },
+    "m1_1": {
+      "defaultId": "digit1",
+      "label": "1",
+      "interactive": true,
+      "input": {
+        "type": "system",
+        "platform": "macos",
+        "backend": "cg-event",
+        "keyCode": 18,
+        "code": "Digit1"
+      }
+    },
+    "m1_10": {
+      "defaultId": "digit0",
+      "label": "0",
+      "interactive": true,
+      "input": {
+        "type": "system",
+        "platform": "macos",
+        "backend": "cg-event",
+        "keyCode": 29,
+        "code": "Digit0"
+      }
+    },
+    "m1_11": {
+      "defaultId": "minus",
+      "label": "-",
+      "interactive": true,
+      "input": {
+        "type": "system",
+        "platform": "macos",
+        "backend": "cg-event",
+        "keyCode": 27,
+        "code": "Minus"
+      }
+    },
+    "m1_12": {
+      "defaultId": "equal",
+      "label": "=",
+      "interactive": true,
+      "input": {
+        "type": "system",
+        "platform": "macos",
+        "backend": "cg-event",
+        "keyCode": 24,
+        "code": "Equal"
+      }
+    },
+    "m1_13": {
+      "defaultId": "backspace",
+      "label": "Backspace",
+      "interactive": true,
+      "input": {
+        "type": "system",
+        "platform": "macos",
+        "backend": "cg-event",
+        "keyCode": 51,
+        "code": "Backspace"
+      }
+    },
+    "m1_2": {
+      "defaultId": "digit2",
+      "label": "2",
+      "interactive": true,
+      "input": {
+        "type": "system",
+        "platform": "macos",
+        "backend": "cg-event",
+        "keyCode": 19,
+        "code": "Digit2"
+      }
+    },
+    "m1_3": {
+      "defaultId": "digit3",
+      "label": "3",
+      "interactive": true,
+      "input": {
+        "type": "system",
+        "platform": "macos",
+        "backend": "cg-event",
+        "keyCode": 20,
+        "code": "Digit3"
+      }
+    },
+    "m1_4": {
+      "defaultId": "digit4",
+      "label": "4",
+      "interactive": true,
+      "input": {
+        "type": "system",
+        "platform": "macos",
+        "backend": "cg-event",
+        "keyCode": 21,
+        "code": "Digit4"
+      }
+    },
+    "m1_5": {
+      "defaultId": "digit5",
+      "label": "5",
+      "interactive": true,
+      "input": {
+        "type": "system",
+        "platform": "macos",
+        "backend": "cg-event",
+        "keyCode": 23,
+        "code": "Digit5"
+      }
+    },
+    "m1_6": {
+      "defaultId": "digit6",
+      "label": "6",
+      "interactive": true,
+      "input": {
+        "type": "system",
+        "platform": "macos",
+        "backend": "cg-event",
+        "keyCode": 22,
+        "code": "Digit6"
+      }
+    },
+    "m1_7": {
+      "defaultId": "digit7",
+      "label": "7",
+      "interactive": true,
+      "input": {
+        "type": "system",
+        "platform": "macos",
+        "backend": "cg-event",
+        "keyCode": 26,
+        "code": "Digit7"
+      }
+    },
+    "m1_8": {
+      "defaultId": "digit8",
+      "label": "8",
+      "interactive": true,
+      "input": {
+        "type": "system",
+        "platform": "macos",
+        "backend": "cg-event",
+        "keyCode": 28,
+        "code": "Digit8"
+      }
+    },
+    "m1_9": {
+      "defaultId": "digit9",
+      "label": "9",
+      "interactive": true,
+      "input": {
+        "type": "system",
+        "platform": "macos",
+        "backend": "cg-event",
+        "keyCode": 25,
+        "code": "Digit9"
+      }
+    },
+    "m2_0": {
+      "defaultId": "tab",
+      "label": "Tab",
+      "interactive": true,
+      "input": {
+        "type": "system",
+        "platform": "macos",
+        "backend": "cg-event",
+        "keyCode": 48,
+        "code": "Tab"
+      }
+    },
+    "m2_1": {
+      "defaultId": "key-q",
+      "label": "Q",
+      "interactive": true,
+      "input": {
+        "type": "system",
+        "platform": "macos",
+        "backend": "cg-event",
+        "keyCode": 12,
+        "code": "KeyQ"
+      }
+    },
+    "m2_10": {
+      "defaultId": "key-p",
+      "label": "P",
+      "interactive": true,
+      "input": {
+        "type": "system",
+        "platform": "macos",
+        "backend": "cg-event",
+        "keyCode": 35,
+        "code": "KeyP"
+      }
+    },
+    "m2_11": {
+      "defaultId": "bracketleft",
+      "label": "[",
+      "interactive": true,
+      "input": {
+        "type": "system",
+        "platform": "macos",
+        "backend": "cg-event",
+        "keyCode": 33,
+        "code": "BracketLeft"
+      }
+    },
+    "m2_12": {
+      "defaultId": "bracketright",
+      "label": "]",
+      "interactive": true,
+      "input": {
+        "type": "system",
+        "platform": "macos",
+        "backend": "cg-event",
+        "keyCode": 30,
+        "code": "BracketRight"
+      }
+    },
+    "m2_13": {
+      "defaultId": "backslash",
+      "label": "\\",
+      "interactive": true,
+      "input": {
+        "type": "system",
+        "platform": "macos",
+        "backend": "cg-event",
+        "keyCode": 42,
+        "code": "Backslash"
+      }
+    },
+    "m2_14": {
+      "defaultId": "delete",
+      "label": "Del",
+      "interactive": true,
+      "input": {
+        "type": "system",
+        "platform": "macos",
+        "backend": "cg-event",
+        "keyCode": 117,
+        "code": "Delete"
+      }
+    },
+    "m2_2": {
+      "defaultId": "key-w",
+      "label": "W",
+      "interactive": true,
+      "input": {
+        "type": "system",
+        "platform": "macos",
+        "backend": "cg-event",
+        "keyCode": 13,
+        "code": "KeyW"
+      }
+    },
+    "m2_3": {
+      "defaultId": "key-e",
+      "label": "E",
+      "interactive": true,
+      "input": {
+        "type": "system",
+        "platform": "macos",
+        "backend": "cg-event",
+        "keyCode": 14,
+        "code": "KeyE"
+      }
+    },
+    "m2_4": {
+      "defaultId": "key-r",
+      "label": "R",
+      "interactive": true,
+      "input": {
+        "type": "system",
+        "platform": "macos",
+        "backend": "cg-event",
+        "keyCode": 15,
+        "code": "KeyR"
+      }
+    },
+    "m2_5": {
+      "defaultId": "key-t",
+      "label": "T",
+      "interactive": true,
+      "input": {
+        "type": "system",
+        "platform": "macos",
+        "backend": "cg-event",
+        "keyCode": 17,
+        "code": "KeyT"
+      }
+    },
+    "m2_6": {
+      "defaultId": "key-y",
+      "label": "Y",
+      "interactive": true,
+      "input": {
+        "type": "system",
+        "platform": "macos",
+        "backend": "cg-event",
+        "keyCode": 16,
+        "code": "KeyY"
+      }
+    },
+    "m2_7": {
+      "defaultId": "key-u",
+      "label": "U",
+      "interactive": true,
+      "input": {
+        "type": "system",
+        "platform": "macos",
+        "backend": "cg-event",
+        "keyCode": 32,
+        "code": "KeyU"
+      }
+    },
+    "m2_8": {
+      "defaultId": "key-i",
+      "label": "I",
+      "interactive": true,
+      "input": {
+        "type": "system",
+        "platform": "macos",
+        "backend": "cg-event",
+        "keyCode": 34,
+        "code": "KeyI"
+      }
+    },
+    "m2_9": {
+      "defaultId": "key-o",
+      "label": "O",
+      "interactive": true,
+      "input": {
+        "type": "system",
+        "platform": "macos",
+        "backend": "cg-event",
+        "keyCode": 31,
+        "code": "KeyO"
+      }
+    },
+    "m3_0": {
+      "defaultId": "capslock",
+      "label": "Caps Lock",
+      "interactive": true,
+      "input": {
+        "type": "system",
+        "platform": "macos",
+        "backend": "cg-event",
+        "keyCode": 57,
+        "code": "CapsLock"
+      }
+    },
+    "m3_1": {
+      "defaultId": "key-a",
+      "label": "A",
+      "interactive": true,
+      "input": {
+        "type": "system",
+        "platform": "macos",
+        "backend": "cg-event",
+        "keyCode": 0,
+        "code": "KeyA"
+      }
+    },
+    "m3_10": {
+      "defaultId": "semicolon",
+      "label": ";",
+      "interactive": true,
+      "input": {
+        "type": "system",
+        "platform": "macos",
+        "backend": "cg-event",
+        "keyCode": 41,
+        "code": "Semicolon"
+      }
+    },
+    "m3_11": {
+      "defaultId": "quote",
+      "label": "'",
+      "interactive": true,
+      "input": {
+        "type": "system",
+        "platform": "macos",
+        "backend": "cg-event",
+        "keyCode": 39,
+        "code": "Quote"
+      }
+    },
+    "m3_13": {
+      "defaultId": "enter",
+      "label": "Enter",
+      "interactive": true,
+      "input": {
+        "type": "system",
+        "platform": "macos",
+        "backend": "cg-event",
+        "keyCode": 36,
+        "code": "Enter"
+      }
+    },
+    "m3_2": {
+      "defaultId": "key-s",
+      "label": "S",
+      "interactive": true,
+      "input": {
+        "type": "system",
+        "platform": "macos",
+        "backend": "cg-event",
+        "keyCode": 1,
+        "code": "KeyS"
+      }
+    },
+    "m3_3": {
+      "defaultId": "key-d",
+      "label": "D",
+      "interactive": true,
+      "input": {
+        "type": "system",
+        "platform": "macos",
+        "backend": "cg-event",
+        "keyCode": 2,
+        "code": "KeyD"
+      }
+    },
+    "m3_4": {
+      "defaultId": "key-f",
+      "label": "F",
+      "interactive": true,
+      "input": {
+        "type": "system",
+        "platform": "macos",
+        "backend": "cg-event",
+        "keyCode": 3,
+        "code": "KeyF"
+      }
+    },
+    "m3_5": {
+      "defaultId": "key-g",
+      "label": "G",
+      "interactive": true,
+      "input": {
+        "type": "system",
+        "platform": "macos",
+        "backend": "cg-event",
+        "keyCode": 5,
+        "code": "KeyG"
+      }
+    },
+    "m3_6": {
+      "defaultId": "key-h",
+      "label": "H",
+      "interactive": true,
+      "input": {
+        "type": "system",
+        "platform": "macos",
+        "backend": "cg-event",
+        "keyCode": 4,
+        "code": "KeyH"
+      }
+    },
+    "m3_7": {
+      "defaultId": "key-j",
+      "label": "J",
+      "interactive": true,
+      "input": {
+        "type": "system",
+        "platform": "macos",
+        "backend": "cg-event",
+        "keyCode": 38,
+        "code": "KeyJ"
+      }
+    },
+    "m3_8": {
+      "defaultId": "key-k",
+      "label": "K",
+      "interactive": true,
+      "input": {
+        "type": "system",
+        "platform": "macos",
+        "backend": "cg-event",
+        "keyCode": 40,
+        "code": "KeyK"
+      }
+    },
+    "m3_9": {
+      "defaultId": "key-l",
+      "label": "L",
+      "interactive": true,
+      "input": {
+        "type": "system",
+        "platform": "macos",
+        "backend": "cg-event",
+        "keyCode": 37,
+        "code": "KeyL"
+      }
+    },
+    "m4_0": {
+      "defaultId": "shiftleft",
+      "label": "Left Shift",
+      "interactive": true,
+      "input": {
+        "type": "system",
+        "platform": "macos",
+        "backend": "cg-event",
+        "keyCode": 56,
+        "code": "ShiftLeft"
+      }
+    },
+    "m4_10": {
+      "defaultId": "period",
+      "label": ".",
+      "interactive": true,
+      "input": {
+        "type": "system",
+        "platform": "macos",
+        "backend": "cg-event",
+        "keyCode": 47,
+        "code": "Period"
+      }
+    },
+    "m4_11": {
+      "defaultId": "slash",
+      "label": "/",
+      "interactive": true,
+      "input": {
+        "type": "system",
+        "platform": "macos",
+        "backend": "cg-event",
+        "keyCode": 44,
+        "code": "Slash"
+      }
+    },
+    "m4_13": {
+      "defaultId": "shiftright",
+      "label": "RShft",
+      "interactive": true,
+      "input": {
+        "type": "system",
+        "platform": "macos",
+        "backend": "cg-event",
+        "keyCode": 60,
+        "code": "ShiftRight"
+      }
+    },
+    "m4_15": {
+      "defaultId": "arrowup",
+      "label": "↑",
+      "interactive": true,
+      "input": {
+        "type": "system",
+        "platform": "macos",
+        "backend": "cg-event",
+        "keyCode": 126,
+        "code": "ArrowUp"
+      }
+    },
+    "m4_2": {
+      "defaultId": "key-z",
+      "label": "Z",
+      "interactive": true,
+      "input": {
+        "type": "system",
+        "platform": "macos",
+        "backend": "cg-event",
+        "keyCode": 6,
+        "code": "KeyZ"
+      }
+    },
+    "m4_3": {
+      "defaultId": "key-x",
+      "label": "X",
+      "interactive": true,
+      "input": {
+        "type": "system",
+        "platform": "macos",
+        "backend": "cg-event",
+        "keyCode": 7,
+        "code": "KeyX"
+      }
+    },
+    "m4_4": {
+      "defaultId": "key-c",
+      "label": "C",
+      "interactive": true,
+      "input": {
+        "type": "system",
+        "platform": "macos",
+        "backend": "cg-event",
+        "keyCode": 8,
+        "code": "KeyC"
+      }
+    },
+    "m4_5": {
+      "defaultId": "key-v",
+      "label": "V",
+      "interactive": true,
+      "input": {
+        "type": "system",
+        "platform": "macos",
+        "backend": "cg-event",
+        "keyCode": 9,
+        "code": "KeyV"
+      }
+    },
+    "m4_6": {
+      "defaultId": "key-b",
+      "label": "B",
+      "interactive": true,
+      "input": {
+        "type": "system",
+        "platform": "macos",
+        "backend": "cg-event",
+        "keyCode": 11,
+        "code": "KeyB"
+      }
+    },
+    "m4_7": {
+      "defaultId": "key-n",
+      "label": "N",
+      "interactive": true,
+      "input": {
+        "type": "system",
+        "platform": "macos",
+        "backend": "cg-event",
+        "keyCode": 45,
+        "code": "KeyN"
+      }
+    },
+    "m4_8": {
+      "defaultId": "key-m",
+      "label": "M",
+      "interactive": true,
+      "input": {
+        "type": "system",
+        "platform": "macos",
+        "backend": "cg-event",
+        "keyCode": 46,
+        "code": "KeyM"
+      }
+    },
+    "m4_9": {
+      "defaultId": "comma",
+      "label": ",",
+      "interactive": true,
+      "input": {
+        "type": "system",
+        "platform": "macos",
+        "backend": "cg-event",
+        "keyCode": 43,
+        "code": "Comma"
+      }
+    },
+    "m5_0": {
+      "defaultId": "controlleft",
+      "label": "Left Ctrl",
+      "interactive": true,
+      "input": {
+        "type": "system",
+        "platform": "macos",
+        "backend": "cg-event",
+        "keyCode": 59,
+        "code": "ControlLeft"
+      }
+    },
+    "m5_1": {
+      "defaultId": "altleft",
+      "label": "LAlt",
+      "interactive": true,
+      "input": {
+        "type": "system",
+        "platform": "macos",
+        "backend": "cg-event",
+        "keyCode": 58,
+        "code": "AltLeft"
+      }
+    },
+    "m5_10": {
+      "defaultId": "mo1",
+      "label": "MO(1)",
+      "interactive": false,
+      "input": {
+        "type": "none",
+        "platform": "macos",
+        "backend": "cg-event",
+        "keyCode": null,
+        "code": ""
+      }
+    },
+    "m5_14": {
+      "defaultId": "arrowleft",
+      "label": "←",
+      "interactive": true,
+      "input": {
+        "type": "system",
+        "platform": "macos",
+        "backend": "cg-event",
+        "keyCode": 123,
+        "code": "ArrowLeft"
+      }
+    },
+    "m5_15": {
+      "defaultId": "arrowdown",
+      "label": "↓",
+      "interactive": true,
+      "input": {
+        "type": "system",
+        "platform": "macos",
+        "backend": "cg-event",
+        "keyCode": 125,
+        "code": "ArrowDown"
+      }
+    },
+    "m5_16": {
+      "defaultId": "arrowright",
+      "label": "→",
+      "interactive": true,
+      "input": {
+        "type": "system",
+        "platform": "macos",
+        "backend": "cg-event",
+        "keyCode": 124,
+        "code": "ArrowRight"
+      }
+    },
+    "m5_2": {
+      "defaultId": "metaleft",
+      "label": "LWin",
+      "interactive": true,
+      "input": {
+        "type": "system",
+        "platform": "macos",
+        "backend": "cg-event",
+        "keyCode": 55,
+        "code": "MetaLeft"
+      }
+    },
+    "m5_6": {
+      "defaultId": "space",
+      "label": "Space",
+      "interactive": true,
+      "input": {
+        "type": "system",
+        "platform": "macos",
+        "backend": "cg-event",
+        "keyCode": 49,
+        "code": "Space"
+      }
+    },
+    "m5_9": {
+      "defaultId": "metaright",
+      "label": "RWin",
+      "interactive": true,
+      "input": {
+        "type": "system",
+        "platform": "macos",
+        "backend": "cg-event",
+        "keyCode": 54,
+        "code": "MetaRight"
+      }
+    }
+  }
+}

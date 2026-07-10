@@ -1,0 +1,23 @@
+{
+  "name": "ghostty-ansi",
+  "colors": {
+    "background": "default",
+    "foreground": "default",
+    "border": "8",
+    "keyNormalFg": "7",
+    "keyNormalBg": "default",
+    "keyActiveFg": "0",
+    "keyActiveBg": "4",
+    "keyModifierFg": "0",
+    "keyModifierBg": "5",
+    "keyPressedBorder": "6",
+    "statusFg": "7",
+    "statusBg": "0"
+  },
+  "style": {
+    "roundedBorder": true,
+    "showShadow": false,
+    "compact": false
+  }
+}
+

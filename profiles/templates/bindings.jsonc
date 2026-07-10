@@ -1,0 +1,60 @@
+{
+  // 按键显示和输入绑定模板。
+  // 这里不描述物理位置，只通过 key id 绑定到 layout.keys[]。
+  "version": 1,
+
+  "bindings": {
+    // key 是 layout.keys[].id。
+    "m0_0": {
+      // 可选默认语义。初次只从 VIA layouts.keymap 导入时通常留空。
+      "defaultId": "",
+
+      // TUI 上显示的文字。空字符串表示画一个空键帽。
+      "label": "",
+
+      // 是否响应输入事件。false 表示显示出来，但不会因为事件高亮。
+      // input.type = none 时建议 interactive = false。
+      "interactive": false,
+
+      "input": {
+        // system：系统可监听的普通按键，例如 Esc、A、Space。
+        // custom：项目自定义虚拟按键，例如 Fn、MO(1)。
+        // none：只显示，不参与输入事件匹配。
+        "type": "none",
+
+        // keyCode 所属平台和后端。keyCode 不是跨平台统一标准。
+        "platform": "macos",
+        "backend": "cg-event",
+
+        // null 表示未绑定。macOS CGEvent 下 Esc 是 53，Space 是 49。
+        "keyCode": null,
+
+        // 人类可读输入名，方便查配置和未来跨平台映射。
+        // 例如 Escape、Space、KeyA、ArrowUp。未知时留空。
+        "code": ""
+      }
+    },
+
+    "m5_6": {
+      "defaultId": "",
+      "label": "",
+      "interactive": false,
+      "input": {
+        "type": "none",
+        "platform": "macos",
+        "backend": "cg-event",
+        "keyCode": null,
+        "code": ""
+      }
+    }
+  },
+
+  // 兼容旧 profile 的建议：
+  // - 旧 key.keyCode 读取时迁移到 bindings[id].input.keyCode；
+  // - 旧 key.label 读取时迁移到 bindings[id].label；
+  // - 旧 key.group 不在这里处理，迁移到 colors 的 colorGroup。
+  "compat": {
+    "legacyKeyCodeField": "keyCode",
+    "legacyLabelField": "label"
+  }
+}

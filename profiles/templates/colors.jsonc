@@ -1,0 +1,73 @@
+{
+  // 颜色模板。
+  // 这里只负责颜色，不负责按键位置和输入绑定。
+  "version": 1,
+
+  // 每个 key 使用哪个颜色分组。key 是 layout.keys[].id。
+  "keyGroups": {
+    "m0_0": "accent",
+    "m5_6": "thumb"
+  },
+
+  "colors": {
+    // 默认颜色。所有可见按键都会 fallback 到这里。
+    "defaults": {
+      "fg": "#5f6365",
+      "bg": "#d8d8d5",
+      "border": "#9b9d99",
+
+      // 按下状态颜色。第一版保持扁平字段，简单好实现。
+      "pressedFg": "#111111",
+      "pressedBg": "#f0c02d",
+      "pressedBorder": "#d39a08"
+    },
+
+    // 分组颜色。keyGroups[id] 会引用这里。
+    "groups": {
+      "any": {
+        "fg": "#e4e1dc",
+        "bg": "#53575a",
+        "border": "#383b3d"
+      },
+      "alpha": {
+        "fg": "#5f6365",
+        "bg": "#d8d8d5",
+        "border": "#9b9d99"
+      },
+      "thumb": {
+        "fg": "#4a3510",
+        "bg": "#e4ad1f",
+        "border": "#c88e06"
+      },
+      "accent": {
+        "fg": "#eafff3",
+        "bg": "#35c5a1",
+        "border": "#159579"
+      },
+      "danger": {
+        "fg": "#fff3ed",
+        "bg": "#e4563f",
+        "border": "#b83c2b"
+      }
+    },
+
+    // 单键颜色，key 是 layout.keys[].id。
+    // 颜色优先级固定为：
+    // colors.keys[key.id] > colors.groups[keyGroups[key.id]] > colors.defaults。
+    "keys": {
+      "m0_0": {
+        "fg": "#eafff3",
+        "bg": "#35c5a1",
+        "border": "#159579"
+      }
+    }
+  },
+
+  // 兼容旧 profile 的建议：
+  // - 旧 key.group 读取时迁移到 keyGroups[id]；
+  // - 旧 colors.groups 和 colors.keys 可以原样保留。
+  "compat": {
+    "legacyGroupField": "group",
+    "newGroupField": "colorGroup"
+  }
+}

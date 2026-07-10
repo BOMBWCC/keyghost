@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "effects": {
+    "enabled": false,
+    "active": "static",
+    "priority": "pressed-over-effect",
+    "presets": {
+      "static": {
+        "type": "static"
+      }
+    }
+  }
+}

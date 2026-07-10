@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "profileId": "preset-100",
+  "name": "NuPhy Air96 V2",
+  "description": "Built-in KeyGhost preset. Edit this preset source if the default labels or key bindings need correction.",
+  "generator": "keyghost",
+  "generatedAt": "2026-06-29T00:00:00+08:00",
+  "source": {
+    "type": "preset-via",
+    "path": "docs/nuphy-air96-v2-via3.json",
+    "vendorId": "0x19F5",
+    "productId": "0x3266",
+    "hash": "sha256:7b1c80099ed9407e7e2d5f2fdd1bc7e096aa26638e2dd87a13b40e9621795d84"
+  },
+  "files": {
+    "layout": "./layout.json",
+    "bindings": "./bindings.json",
+    "colors": "./colors.json",
+    "effects": "./effects.json"
+  },
+  "mergePolicy": {
+    "inlineOverridesFiles": true
+  },
+  "matrix": {},
+  "layout": {
+    "unit": 0,
+    "keys": null
+  },
+  "bindings": {},
+  "colors": {
+    "colors": {
+      "defaults": {},
+      "groups": null,
+      "keys": null
+    }
+  },
+  "effects": {
+    "effects": {
+      "enabled": false,
+      "active": "",
+      "presets": null
+    }
+  }
+}

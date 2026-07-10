@@ -1,0 +1,56 @@
+{
+  // 主配置文件。它负责把 layout / bindings / colors / effects 组合起来。
+  // 这样用户最常改的按键分布可以单独放在 layout.jsonc 里。
+  "version": 1,
+
+  // 稳定 ID，给程序内部识别用。name 可以改，profileId 尽量不要变。
+  "profileId": "nuphy-air75-v2",
+
+  // 人类可读名称，显示在 TUI 标题栏/状态栏。
+  "name": "NuPhy Air75 V2",
+
+  // 可选说明，写给人看的。
+  "description": "Generated from VIA JSON. Layout, labels, input bindings, colors, and effects are split into separate files.",
+
+  // 生成工具和生成时间。generatedAt 建议使用本地时区或 UTC。
+  "generator": "keyghost",
+  "generatedAt": "2026-06-29T00:00:00+08:00",
+
+  // 原始来源信息。只表示这个 profile 从哪里导入；
+  // KeyGhost 不会修改厂商 JSON，也不会写回键盘固件。
+  "source": {
+    "type": "via",
+    "path": "docs/nuphy-air75-v2-via3.json",
+    "vendorId": "0x19F5",
+    "productId": "0x3246",
+
+    // 可选。以后重新导入时可以用来判断源文件是否变化。
+    // 不计算时留空；计算后可以写 sha256:xxxx。
+    "hash": ""
+  },
+
+  // 引用的子配置文件。路径建议相对当前 profile.json。
+  "files": {
+    // 物理布局：matrix / x / y / w / h / visible / enabled。
+    "layout": "./layout.json",
+
+    // 输入绑定和显示文字：label / input / interactive。
+    "bindings": "./bindings.json",
+
+    // 颜色：defaults / groups / keys。
+    "colors": "./colors.json",
+
+    // 动态效果：static / breathing / wave / rainbow / reactive。
+    "effects": "./effects.json"
+  },
+
+  // 读取优先级建议：
+  // 1. 主 profile 中的内联字段优先；
+  // 2. files 引用的外部 JSON 其次；
+  // 3. 程序默认值最后。
+  //
+  // 第一版可以只使用 files，不做复杂 merge。
+  "mergePolicy": {
+    "inlineOverridesFiles": true
+  }
+}
