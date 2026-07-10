@@ -14,12 +14,12 @@ test:
 
 build: agent
 	go build -o $(BIN) ./cmd/keyghost
+	cp $(BIN) keyghost
 
 agent:
 	cd $(AGENT_DIR) && swift build
-
 run: build
-	./$(BIN)
+	./keyghost
 
 mock: build
 	./$(BIN) tui --source mock --mock-events $(MOCK_EVENTS)
@@ -93,6 +93,5 @@ v01-acceptance: v01-check v01-real-agent-smoke v01-input-smoke
 
 doctor: build
 	./$(BIN) doctor
-
 clean:
-	rm -rf bin
+	rm -rf bin keyghost
